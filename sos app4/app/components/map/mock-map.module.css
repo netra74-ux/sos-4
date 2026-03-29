@@ -1,0 +1,106 @@
+.map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+  position: relative;
+}
+
+.mapActive {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px var(--color-primary), var(--shadow-primary);
+}
+
+.mapBg {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.accuracyCircle {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(0, 208, 132, 0.15);
+  border: 1px solid rgba(0, 208, 132, 0.4);
+}
+
+.accuracyActive {
+  background: rgba(255, 31, 61, 0.12);
+  border-color: rgba(255, 31, 61, 0.35);
+  animation: pulse-ring 2.5s ease-out infinite;
+}
+
+.markerWrapper {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.markerDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-safe);
+  border: 2px solid white;
+  box-shadow: 0 0 8px rgba(0, 208, 132, 0.6);
+}
+
+.markerDotActive {
+  background: var(--color-primary);
+  box-shadow: 0 0 8px rgba(255, 31, 61, 0.6);
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+.markerIcon {
+  display: flex;
+}
+
+.coords {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-bg-card);
+  color: var(--color-text-secondary);
+  font-size: var(--text-xs);
+  border-top: 1px solid var(--color-border);
+}
+
+.coordText {
+  font-family: var(--family-mono);
+  flex: 1;
+}
+
+.gpsLabel {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-safe);
+  background: var(--color-safe-subtle);
+  padding: 1px 5px;
+  border-radius: var(--radius-sm);
+}
+
+.locationLabel {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

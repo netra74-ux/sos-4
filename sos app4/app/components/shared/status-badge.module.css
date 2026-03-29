@@ -1,0 +1,35 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border: 1px solid transparent;
+}
+
+.safe {
+  background: var(--color-safe-subtle);
+  color: var(--color-safe);
+  border-color: rgba(0, 208, 132, 0.25);
+}
+
+.alerting {
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+  border-color: rgba(255, 31, 61, 0.25);
+  animation: blink 2s ease-in-out infinite;
+}
+
+.label {
+  font-family: var(--family-mono);
+}
+
+.timer {
+  font-family: var(--family-mono);
+  font-size: var(--text-xs);
+  opacity: 0.8;
+  margin-left: var(--space-1);
+}
